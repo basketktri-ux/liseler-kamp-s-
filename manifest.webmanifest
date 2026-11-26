@@ -1,0 +1,16 @@
+{
+  "name": "Osmaniye Kampüs Atlası",
+  "short_name": "Kampüs Atlası",
+  "description": "Osmaniye Liseler Kampüsü: içinde yürüyebileceğiniz 3B dış mekân modeli.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#f5f7ed",
+  "theme_color": "#193b34",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
